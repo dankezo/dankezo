@@ -18,5 +18,5 @@ ship whatever survives.
   _.( T   )  `  /   - me, shipping to production anyway
 ```
 
-<sub>Mergit payout wallet: 0xf8d0550fa886f09853b0Cb7b1ADCdd15B2af1ab0</sub>
+<sub>Mergit payout wallet: 0xf8d0550fa886f09853b0Cb7b1ADCdd15B2af1ab0</sub> <br>
 <sub>Payal: dannyphan190@gmail.com</sub>
