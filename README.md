@@ -14,11 +14,6 @@ strong enough), and unreasonable confidence. Then anything is possible.**
 Automation, data processing, web, and security. I point AI agents at
 problems, QA them like they owe me money, and ship whatever survives.
 
-- [antiRea](https://github.com/dankezo/antiRea) - meters dataset access per identity, flags bot-abuse crews
-- [3D Lab](https://github.com/dankezo/3Dlabobo) - playable 3D experiments, all in the browser
-- [gh-achievement-hunter](https://github.com/dankezo/gh-achievement-hunter) - agent skill for hunting GitHub badges, legitimately
-- [dannyphan.me](https://dannyphan.me) - the hub
-
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=dankezo&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="165"/>
