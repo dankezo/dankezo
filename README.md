@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="Danny Phan - certified super vibe coder" width="100%"/>
+<img src="banner.svg?v=2" alt="Danny Phan - certified super vibe coder" width="100%"/>
 
 ![Vibe](https://img.shields.io/badge/vibe-certified-ff6ec7?style=for-the-badge)
 ![ARAM](https://img.shields.io/badge/ARAM-Mayhem-ff4655?style=for-the-badge)
@@ -13,6 +13,11 @@ strong enough), and unreasonable confidence. Then anything is possible.**
 
 Automation, data processing, web, and security. I point AI agents at
 problems, QA them like they owe me money, and ship whatever survives.
+
+- [antiRea](https://github.com/dankezo/antiRea) - meters dataset access per identity, flags bot-abuse crews
+- [3D Lab](https://github.com/dankezo/3Dlabobo) - playable 3D experiments, all in the browser
+- [gh-achievement-hunter](https://github.com/dankezo/gh-achievement-hunter) - agent skill for hunting GitHub badges, legitimately
+- [dannyphan.me](https://dannyphan.me) - the hub
 
 <div align="center">
 
